@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+	kor = prompt("국어 점수 입력");
+	eng = prompt("국어 점수 입력");
+	math = prompt("국어 점수 입력");
+	
+	document.write("합계:" + eval(kor + "+" + eng + "+" + math) + "<br>"); 
+	document.write("평균:" + eval(kor + "+" + eng + "+" + math)/3 + "<br>");
+	
+	var avg = eval(kor + "+" + eng + "+" + math)/3;
+	if(avg >= 90){
+		document.write("A 학점");
+	}
+	else if(avg >= 80){
+		document.write("B 학점");
+	}
+	else if (avg >= 70){
+		document.write("C 학점");
+	}
+	else if (avg >= 60){
+		document.write("D 학점");
+	}
+	else {
+		document.write("F 학점");
+	}
+	
+	document.write("<br>")
+	
+	switch (true){
+	case avg >= 90:
+		document.write("A 학점");
+		break;
+	case avg >= 80:
+		document.write("B 학점");
+		break;
+	case avg >= 70:
+		document.write("C 학점");
+		break;
+	case avg >= 60:
+		document.write("D 학점");
+		break;
+	case avg < 60:	
+		document.write("F 학점");
+		
+	}
+</script>
+</head>
+<body>
+
+</body>
+</html>
+<!-- 
+국어:77 입력받아
+영어:89
+수학:100
+
+
+합계:266
+평균:88.66666666666667
+
+B학점 if~else 
+B학점 switch~case 
+ -->
+ 

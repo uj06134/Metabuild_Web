@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex02</title>
+
+<style type="text/css">
+	#result{
+		width: 200px;
+		height: 100px;
+		background: yellow;
+		text-align:center;
+	}
+</style>
+<script type="text/javascript">
+	function sumOfTwo(a,b){
+		alert(a+' '+b+' '+'버튼을 클릭했습니다');
+		myarea = document.getElementById("result");
+		myarea.innerHTML = "a+b의 값은" + (a+b) + "입니다."
+	}
+</script>
+</head>
+<body>
+	<form>
+		<input type="button" value="a=3, b=10" onClick="sumOfTwo(3,10)">
+		<input type="button" value="b=7" onClick="sumOfTwo()">
+		<input type="button" value="a=5" onClick="sumOfTwo()">
+	</form>
+	<br>
+	<div id="result">
+		
+	</div>
+
+</body>
+</html>

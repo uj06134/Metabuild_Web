@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex07</title>
+</head>
+<body>
+<table border="1" width="400" height="300" align="center">
+	<tr border="1">
+		<td rowspan="3" align="center" bgcolor="red">일</td>
+		<td colspan="3" bgcolor="orange">이</td>
+	</tr>
+	<tr border="1">
+		<td colspan="2" bgcolor="yellow">삼</td>
+		<td rowspan="3" align="right" bgcolor="grenn">사</td>
+	</tr>
+	<tr border="1">
+		<td bgcolor="blue">오</td>
+		<td align="center" bgcolor="navy">육</td>
+	</tr>
+	<tr border="1">
+		<td colspan="3" bgcolor="purple">칠</td>
+	</tr>
+</body>
+</html>

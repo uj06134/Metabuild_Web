@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex13_form_click_focus.html</title>
+
+</head>
+<body>
+	<form name="myform" id="myform" action="abc.jsp">
+		<div>
+			<span class="item"> 아이디 : </span> <input id="userId" type="text" />
+		</div>
+		<div>
+			<span class="item"> 이름 : </span> <input id="userName" type="text" />
+		</div>
+		<div>
+			<span class="item"> 암호 : </span> <input id="pwd" type="password" />
+		</div>
+		<div>
+			<span class="item"> 암호 확인 : </span> <input id="pwdConfirm" type="password" />
+		</div>
+		<div>
+			<span class="item"> 음악감상 </span> 
+			<input type="checkbox" name="hobby" value="music"> 
+		</div>
+		<div>
+			<span class="item"> 요가 </span> 
+			<input type="checkbox" name="hobby" value="yoga">
+		</div>
+		<div>
+			<span class="item"> 독서 </span> 
+			<input type="checkbox" name="hobby" value="reading">
+		</div>
+		<div>
+			<span class="item"> 좋아하는 커피 </span> 
+			<select name="coffee" id="favocoffee"> 
+				<option value="">선택</option>
+				<option value="아메리카노">아메리카노</option>
+				<option value="카페라떼">카페라떼</option>
+				<option value="카푸치노">카푸치노</option>
+				<option value="캬라멜마끼아또">캬라멜마끼아또</option>
+			</select>
+		</div>
+		<div>
+			<span class="item"> 남 </span> 
+			<input type="radio" name="gender" value="남">
+		</div>
+		<div>
+			<span class="item"> 여 </span> 
+			<input type="radio" name="gender" value="여">
+		</div>
+		<input type="submit" id="regBtn" value="회원가입" /> 
+		<input type="button" id="cnlBtn" value="초기화" />
+	</form>
+</body>
+</html>
+
+
+

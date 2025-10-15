@@ -1,0 +1,187 @@
+
+9월 04, 2025 10:47:18.494 NEW SESSION
+9월 04, 2025 10:47:18.494 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 10:47:18.495 I0000 00:00:1756950438.493495    7208 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 10:47:18.547 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 10:47:18.688 [13008:10456:0904/104718.688:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 10:47:41.245 [13008:10456:0904/104741.244:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 10:48:23.684 [13008:10456:0904/104823.684:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 10:50:13.941 [13008:10456:0904/105013.941:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 10:51:22.453 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 10:51:22.453 I0000 00:00:1756950682.453398    3656 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 10:51:22.501 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 10:51:22.642 [3940:15048:0904/105122.641:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 04, 2025 10:56:51.81 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 10:56:51.81 I0000 00:00:1756951011.081091   12744 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 10:56:51.130 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 10:56:51.285 [13240:9660:0904/105651.285:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 10:57:15.153 [13240:9660:0904/105715.151:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 10:57:59.963 [13240:9660:0904/105759.962:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 10:59:32.736 [13240:9660:0904/105932.736:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 11:02:40.426 [13240:9660:0904/110240.425:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 11:10:01.837 [13240:9660:0904/111001.837:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 15:39:36.70 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 15:39:36.71 I0000 00:00:1756967976.070017   15996 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 15:39:36.116 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 15:39:36.266 [9980:14168:0904/153936.265:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 15:40:03.00 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 15:40:03.01 I0000 00:00:1756968003.001085    5492 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 15:40:03.42 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 15:40:03.177 [19080:14124:0904/154003.176:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 15:40:32.96 [19080:14124:0904/154032.094:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 15:41:20.42 [19080:14124:0904/154120.041:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 15:42:58.718 [19080:14124:0904/154258.717:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 15:45:41.54 [19080:14124:0904/154541.054:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 15:53:25.416 [19080:14124:0904/155325.416:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 17:36:43.696 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 17:36:43.697 I0000 00:00:1756975003.697359   13240 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 17:36:43.734 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 17:37:53.148 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 17:37:53.148 I0000 00:00:1756975073.148762   16076 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 17:37:53.194 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 17:37:53.359 [18372:13608:0904/173753.359:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 04, 2025 17:39:48.756 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 17:39:48.757 I0000 00:00:1756975188.756806   13240 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 17:39:48.808 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 17:39:48.909 [19380:15700:0904/173948.908:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 04, 2025 18:03:23.166 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 18:03:23.167 I0000 00:00:1756976603.167061    9912 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 18:03:23.203 Created TensorFlow Lite XNNPACK delegate for CPU.
+
+9월 04, 2025 18:14:55.616 NEW SESSION
+9월 04, 2025 18:14:55.616 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 04, 2025 18:14:55.616 I0000 00:00:1756977295.616358    6452 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 04, 2025 18:14:55.650 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 04, 2025 18:14:55.772 [5300:4252:0904/181455.772:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 18:15:25.365 [5300:4252:0904/181525.365:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 04, 2025 18:16:10.970 [5300:4252:0904/181610.969:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+
+9월 05, 2025 09:32:50.114 NEW SESSION
+9월 05, 2025 09:32:50.114 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 09:32:50.115 I0000 00:00:1757032370.113672   17356 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 09:32:50.170 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 09:42:26.601 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 09:42:26.602 I0000 00:00:1757032946.602159    2052 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 09:42:26.651 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 09:42:26.757 [3552:5104:0905/094226.756:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 05, 2025 09:43:06.697 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 09:43:06.698 I0000 00:00:1757032986.697228   11164 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 09:43:06.740 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 09:43:06.988 [4340:13544:0905/094306.987:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 09:43:33.462 [4340:13544:0905/094333.462:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 14:44:37.958 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 14:44:37.959 I0000 00:00:1757051077.958992   19368 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 14:44:38.05 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 14:44:38.120 [18948:18884:0905/144438.119:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 14:45:03.528 [18948:18884:0905/144503.527:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 14:45:55.322 [18948:18884:0905/144555.322:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 14:47:54.771 [18948:18884:0905/144754.771:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 14:51:00.405 [18948:18884:0905/145100.405:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 14:56:35.836 [18948:18884:0905/145635.836:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 05, 2025 15:12:15.350 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 15:12:15.350 I0000 00:00:1757052735.351274   12924 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 15:12:15.411 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 15:12:15.515 [17472:16780:0905/151215.514:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 15:12:42.463 [17472:16780:0905/151242.462:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 15:13:23.846 [17472:16780:0905/151323.845:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 15:15:00.153 [17472:16780:0905/151500.153:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 15:18:17.160 [17472:16780:0905/151817.160:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 05, 2025 15:46:08.988 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 15:46:08.988 I0000 00:00:1757054768.988831     452 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 15:46:09.34 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 15:46:09.277 [7456:16776:0905/154609.276:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 15:46:33.335 [7456:16776:0905/154633.335:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 05, 2025 15:50:50.825 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 15:50:50.825 I0000 00:00:1757055050.825708    8256 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 15:50:50.889 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 15:50:51.23 [2428:6712:0905/155051.023:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 15:51:20.829 [2428:6712:0905/155120.829:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 15:52:08.738 [2428:6712:0905/155208.737:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 15:53:32.104 [2428:6712:0905/155332.104:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 05, 2025 16:02:20.312 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 16:02:20.312 I0000 00:00:1757055740.312445    5644 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 16:02:20.356 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 16:02:20.475 [1912:3060:0905/160220.475:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:02:47.956 [1912:3060:0905/160247.956:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:03:30.332 [1912:3060:0905/160330.332:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:05:09.334 [1912:3060:0905/160509.334:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:08:09.479 [1912:3060:0905/160809.478:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:14:41.280 [1912:3060:0905/161441.279:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:32:51.469 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 16:32:51.469 I0000 00:00:1757057571.469219   10644 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 16:32:51.515 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 16:32:51.644 [3776:19120:0905/163251.643:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:33:15.747 [3776:19120:0905/163315.747:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:34:05.229 [3776:19120:0905/163405.229:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:35:35.777 [3776:19120:0905/163535.777:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:39:18.162 [3776:19120:0905/163918.162:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:45:12.158 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 16:45:12.158 I0000 00:00:1757058312.158913    8748 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 16:45:12.205 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 16:45:12.354 [15068:9340:0905/164512.354:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:45:19.679 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 16:45:19.681 I0000 00:00:1757058319.680512    3924 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 16:45:19.725 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 16:45:19.833 [1224:9712:0905/164519.833:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:45:46.432 [1224:9712:0905/164546.432:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:46:42.985 [1224:9712:0905/164642.984:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:48:24.08 [1224:9712:0905/164824.007:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:51:47.521 [1224:9712:0905/165147.521:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:58:13.105 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 16:58:13.106 I0000 00:00:1757059093.106443    2272 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 16:58:13.151 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 16:58:13.254 [11532:9628:0905/165813.254:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 05, 2025 16:58:44.161 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 16:58:44.161 I0000 00:00:1757059124.161500    8060 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 16:58:44.207 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 16:58:44.346 [16068:16488:0905/165844.346:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 16:59:07.553 [16068:16488:0905/165907.553:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 17:00:05.687 [16068:16488:0905/170005.687:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 05, 2025 17:05:46.705 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 17:05:46.705 I0000 00:00:1757059546.704874   13732 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 17:05:46.754 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 17:05:46.883 [13600:11360:0905/170546.883:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 17:06:14.40 [13600:11360:0905/170614.040:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 17:06:39.563 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 17:06:39.565 I0000 00:00:1757059599.564331   12736 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 17:06:39.611 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 17:06:39.752 [12688:2716:0905/170639.752:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 05, 2025 17:13:41.789 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 17:13:41.789 I0000 00:00:1757060021.789768   19416 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 17:13:41.834 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 17:13:42.119 [18924:15096:0905/171342.119:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 17:14:12.217 [18924:15096:0905/171412.216:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 05, 2025 17:44:58.981 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 05, 2025 17:44:58.982 I0000 00:00:1757061898.981747    8272 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 05, 2025 17:44:59.27 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 05, 2025 17:44:59.249 [14944:6656:0905/174459.249:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 05, 2025 17:45:23.290 [14944:6656:0905/174523.290:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+
+9월 08, 2025 09:33:55.697 NEW SESSION
+9월 08, 2025 09:33:55.697 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 08, 2025 09:33:55.697 I0000 00:00:1757291635.696284   16056 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 08, 2025 09:33:55.744 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 08, 2025 09:33:55.916 [9356:4620:0908/093355.916:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 09:34:25.914 [9356:4620:0908/093425.914:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 09:35:08.566 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 08, 2025 09:35:08.566 I0000 00:00:1757291708.566296   14256 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 08, 2025 09:35:08.610 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 08, 2025 09:35:08.736 [11860:7764:0908/093508.736:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 09:35:35.645 [11860:7764:0908/093535.645:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 09:36:35.473 [11860:7764:0908/093635.473:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 09:38:21.442 [11860:7764:0908/093821.441:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 09:41:02.810 [11860:7764:0908/094102.809:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 09:48:54.520 [11860:7764:0908/094854.520:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 10:29:58.664 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 08, 2025 10:29:58.664 I0000 00:00:1757294998.664276    8200 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 08, 2025 10:29:58.708 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 08, 2025 10:29:58.879 [15168:8024:0908/102958.879:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 10:30:20.18 [15168:8024:0908/103020.018:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 10:31:01.167 [15168:8024:0908/103101.167:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 10:32:54.717 [15168:8024:0908/103254.716:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+9월 08, 2025 10:44:55.198 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+9월 08, 2025 10:44:55.198 I0000 00:00:1757295895.199244   18464 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+9월 08, 2025 10:44:55.248 Created TensorFlow Lite XNNPACK delegate for CPU.
+9월 08, 2025 10:44:55.359 [932:8140:0908/104455.359:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 10:45:17.879 [932:8140:0908/104517.878:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+9월 08, 2025 10:46:03.885 [932:8140:0908/104603.885:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT

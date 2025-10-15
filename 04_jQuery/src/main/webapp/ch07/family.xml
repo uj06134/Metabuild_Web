@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<family>
+	<father>
+		<name>홍길동</name>
+		<age>30</age>
+	</father>
+	<son order=1></son>
+	<son order=2></son>
+	<son order=3></son>
+</family>

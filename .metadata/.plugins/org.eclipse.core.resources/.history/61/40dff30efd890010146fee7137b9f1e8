@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex01</title>
+</head>
+<!-- onLoad: 이벤트 처리 -->
+<body onLoad="window.open()">
+
+</body>
+</html>

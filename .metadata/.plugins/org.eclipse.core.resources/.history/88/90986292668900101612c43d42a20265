@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex03</title>
+</head>
+<body>
+<script type="text/javascript">
+	su = prompt("정수를 입력하세요"); // 확인(입력값), 취소:null 
+	document.write("su: " + su + "<br>");
+	document.write(typeof(su) + "<br>");
+	
+	// 문자 -> 숫자
+	document.write(parseInt(su)+1 +"<br>");
+	document.write(Number(su)+1 +"<br>");
+	document.write(+su+1 +"<br>");
+	document.write(eval(su)+1 +"<br>");
+	
+	// 문자 -> 실수
+	document.write(parseInt("1.23")+1 +"<br>");
+	document.write(Number("1.23")+1 +"<br>");
+	document.write(+"1.23"+1 +"<br>");
+	document.write(eval("1.23")+1 +"<br>");
+</script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex03_first_last.html</title>
+<style type="text/css">
+	.style1{
+		color:red;
+		background-color: skyblue;
+		
+	}
+	.style2{
+		color:blue;
+		background-color: yellow;
+	}
+</style>
+
+</head>
+<script type="text/javascript" src="../js/jquery.js"></script>
+<script type="text/javascript">
+	$(document).ready(function(){
+		// $('tr:first').addClass('style1');
+		// $('tr:first-child').addClass('style1');
+		// $('tr:last-child').addClass('style1');
+		// $('tr:nth-child(2)').addClass('style1');
+		
+		// $('td:eq(1)').css('backgroundColor', 'blue');
+		// 시작하는 번호가 다르다
+		
+		 $('tr:nth-child(2n)').addClass('style2');
+
+	})
+</script>
+<body>
+	<table border=1>
+		<tr>
+			<td>one</td>
+			<td>one</td>
+			<td>one</td>
+			<td>one</td>
+			<td>one</td>
+			<td>one</td>
+		</tr>
+		<tr>
+			<td>two</td>
+			<td>two</td>
+			<td>two</td>
+			<td>two</td>
+			<td>two</td>
+			<td>two</td>
+		</tr>
+		<tr>
+			<td>three</td>
+			<td>three</td>
+			<td>three</td>
+			<td>three</td>
+			<td>three</td>
+			<td>three</td>
+		</tr>
+		<tr>
+			<td>four</td>
+			<td>four</td>
+			<td>four</td>
+			<td>four</td>
+			<td>four</td>
+			<td>four</td>
+		</tr>
+		<tr>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+		</tr>
+		<tr>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+		</tr>
+		<tr>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+		</tr>
+		<tr>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+		</tr>
+		<tr>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+			<td>five</td>
+		</tr>
+	</table>
+	<br>
+	<br>
+	<table border=1>
+		<tr>
+			<td>one</td>
+		</tr>
+		<tr>
+			<td>two</td>
+		</tr>
+		<tr>
+			<td>three</td>
+		</tr>
+		<tr>
+			<td>four</td>
+		</tr>
+		<tr>
+			<td>five</td>
+		</tr>
+	</table>
+
+</body>
+</html>

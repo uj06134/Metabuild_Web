@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>첫번쨰 예제</title>
+</head>
+<body>
+	첫번쨰 예제	<br>
+	<h1>HTML1</h1>
+	<h2>HTML2</h2>
+	<h3>HTML3</h3>
+	<b>b태그</b>
+	<ul>
+		<li>사과</li>
+		<li>포도</li>
+		<li>복숭아</li>
+	</ul>
+	
+</body>
+</html>
+<!-- 주석: ctrl + shift + / -->

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex02</title>
+<script type="text/javascript">
+	function check(){
+		
+		if(myform.id.value == ""){
+			alert("id 누락");
+			return false;
+			
+		}
+		if(myform.pw.value == ""){
+			alert("pw 누락");
+			return false;
+		}
+		if(myform.pw.value.length < 3 || myform.pw.value.length > 5){
+			alert("비밀번호는 3~5자리 입력가능")
+			return false;
+		}
+		if(isNaN(myform.pw.value)){
+			alert("비번은 숫자만 입력 가능")
+			return false;
+		}
+		
+		len = myform.song.length;
+		flag = false;
+		for(i=0;i<len;i+=1){
+			if(myform.song[i].checked){
+				
+			}	
+		}
+		
+	}// check
+</script>
+</head>
+<body>
+	<form name="myform" action="result.jsp">
+		<p>
+			<span>아이디</span> <input type="text" name="id"> 
+		</p>
+		<p>
+			<span>비밀번호</span> <input type="password" name="pw"> 
+		</p>
+		
+		<p>
+			가장 좋아하는 노래 선택하세요.
+			<input type = "radio" name="song" value="좋은날">좋은날
+			<input type = "radio" name="song" value="단발머리">단발머리
+			<input type = "radio" name="song" value="광화문연가">광화문연가
+			<input type = "radio" name="song" value="희망사항">희망사항
+		</p>
+		
+		<p>
+			<input type="submit" value="전송" onClick="return check()">
+		</p>
+		
+		
+		
+	</form>
+</body>
+</html>

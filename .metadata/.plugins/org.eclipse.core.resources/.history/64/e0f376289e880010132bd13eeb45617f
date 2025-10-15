@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex04</title>
+</head>
+<body>
+	<ul>
+		<li><a href="#one">네이버</a>
+		<li><a href="#two">메타빌드</a></li>
+		<li><a href="#three">Ex02.html</a></li>
+	</ul>
+	
+	<a href="https://www.daum.net/"><img alt="" src="images/cafe3.jpg" height="900"></a>
+	<br>
+	<a href="#">맨 위로 이동하기</a>
+	
+</body>
+</html>

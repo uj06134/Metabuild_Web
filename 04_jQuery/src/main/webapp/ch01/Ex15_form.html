@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+	
+</head>
+<body>
+	<form name="myform" action="result.jsp">
+		이름 : <input type="text" name="name"> <br><br>
+		
+		좋아하는 영화 선택하세요.<br>
+		<input type="radio" name="movie" value="인디아나존스"> 인디아나존스
+		<input type="radio" name="movie" value="해리포터"> 해리포터
+		<input type="radio" name="movie" value="반지의 제왕"> 반지의 제왕
+		<br><br>
+		
+		
+		좋아하는 과일 선택하세요<br>
+		<input type="checkbox" name="fruit" value="사과">사과
+		<input type="checkbox" name="fruit" value="포도">포도
+		<input type="checkbox" name="fruit" value="복숭아">복숭아
+		<input type="checkbox" name="fruit" value="수박">수박
+		<br><br>
+		
+		좋아하는 취미 선택하세요.<br>
+		<select id="hobby">
+			<option value="">선택</option>
+			<option value="등산">등산</option>
+			<option value="공부">공부</option>
+			<option value="게임">게임</option>
+			<option value="요리">요리</option>
+		</select>
+		
+		<br><br>
+		
+		<input type="submit" value="확인"  onClick="return check()">
+	</form>
+</body>
+</html>
+

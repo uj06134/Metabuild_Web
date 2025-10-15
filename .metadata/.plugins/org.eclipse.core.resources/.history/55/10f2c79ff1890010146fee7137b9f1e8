@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+	function input(){
+		kor = prompt("국어점수는?","77");
+		eng = Number(prompt("영어점수는?","89"));
+		math = +prompt("수학점수는?","100");
+		
+		kor = Number(kor); // "77"=>77
+		
+		sum = kor + eng + math;
+		avg = sum / 3;
+		document.write("국어:"+kor+"<br>");
+		document.write("영어:"+eng+"<br>");
+		document.write("수학:"+math+"<br>");
+		document.write("합계:"+sum+"<br>");
+		document.write("평균1:"+avg+"<br>");
+		document.write("평균2:"+Math.round(avg)+"<br>");
+		document.write("평균3:"+avg.toFixed(2)+"<br>");
+		
+		if(avg>=90){
+			document.write("A학점");
+		}else if(avg>=80){
+			document.write("B학점");
+		}else if(avg>=70){
+			document.write("C학점");
+		}else if(avg>=60){
+			document.write("D학점");
+		}else{
+			document.write("F학점");
+		}
+		document.write("<br>");
+		
+		switch(parseInt(avg/10)){
+			case 10 : 
+			case 9 : document.write("A학점"); break;
+			case 8 : document.write("B학점"); break;
+			case 7 : document.write("C학점"); break;
+			case 6 : document.write("D학점"); break;
+			default : document.write("F학점");
+		}
+	}//input
+	
+</script>
+</head>
+<body  onLoad="input()">
+
+</body> 
+</html>
+
+
+
+
+
+
+
+<!-- 
+국어:77 입력받아
+영어:89
+수학:100
+
+
+합계:266
+평균:88.66666666666667
+
+B학점 if~else 
+B학점 switch~case 
+ -->
+ 

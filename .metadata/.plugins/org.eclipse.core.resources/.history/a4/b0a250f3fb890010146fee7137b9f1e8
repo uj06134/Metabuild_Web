@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex09</title>
+<script type="text/javascript">
+	document.write(Math.max(10,20,3,56,43) + "<br>");
+	document.write(Math.round(1.89) + "<br>");
+	document.write(Math.floor(1.89) + "<br>");
+</script>
+
+</head>
+<body>
+
+</body>
+</html>

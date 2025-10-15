@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Ex09_get.html</title>
+	<style>
+		td {
+			border: 1px solid gray;
+		}
+	</style>
+	<script src="../js/jquery.js" type="text/javascript"></script>
+	<script type="text/javascript">
+		$(function(){
+			$.get("item.xml",function(data){
+				$('#treeData').append(
+						"<tr>" + 
+						"<td>id</td>" + 
+						"<td>name</td>" + 
+						"<td>price</td>" + 
+						"<td>description</td>" + 
+						"</tr>");
+			});
+		});
+	</script>
+</head>
+<body>
+	<table id="treeData"></table>
+</body>
+</html>
+
+

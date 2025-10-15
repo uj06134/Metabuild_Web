@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex05_fadeIn_fadeOut.html</title>
+<style>
+p {
+	width: 400px;
+	height: 90px;
+	border: 1px solid black;
+}
+
+div {
+	position: absolute; /* fixed도 되지만 화면을 줄이면 div의 위치가 이상해진다. */
+	width: 400px;
+	height: 65px;
+	font-size: 36px;
+	text-align: center;
+	background: red; /* 아래 display:none 때문에 처음에 배경색 안보인다. */
+	padding-top: 25px;
+	top: 16px;
+	left: 9px;
+	display: none;
+}
+
+span {
+	display : none;
+	color: yellow;
+}
+</style>
+
+</head>
+<body>
+	<p>
+	불투명도를 점점 높여서 보이도록 한다.
+	speed를 fast, normal, slow 또는 0이상의 숫자(밀리세컨드	단위)를 준다.
+	에니메이션이 끝난 후에 실행할 함수를 지정한다.
+	</p>
+	<div>
+		<span> S U C C E S S ! </span>
+	</div>
+	<button id="fadeIn">fadeIn</button>
+	<button id="fadeOut">fadeOut</button>
+	<button id="fadeToggle">fadeToggle</button>
+</body>
+</html>
+
+
+
+
+
+

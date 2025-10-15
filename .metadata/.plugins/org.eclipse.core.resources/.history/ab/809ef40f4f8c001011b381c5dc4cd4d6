@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>유효성 검사</title>
+<script type="text/javascript">
+	function check() {
+		// id 누락 체크
+		if (myform.id.value == "") {
+			alert("id 누락");
+			myform.id.focus();
+			return false;
+		}
+		// pw 누락 체크
+		if (myform.password.value == "") {
+			alert("password 누락");
+			myform.password.focus();
+			return false;
+		}
+		// pw 일치 체크
+		if (myform.password.value != myform.repassword.value) {
+			alert("password가 일치하지 않음");
+			myform.password.select();
+			return false;
+		}
+		// 전화번호 숫자 체크
+		if (isNaN(myform.phone1.value) || isNaN(myform.phone2.value)) {
+			alert("전화번호는 숫자만 입력 가능");
+			return false;
+		}
+		 
+		/* regex = /^\d{4}$/
+		if (myform.phone1.value.search(regex) == -1 || isNaN(myform.phone2.value)) {
+			alert("숫자만 입력 가능합니다.");
+			return false;
+		} */
+
+		// 가수 체크
+		flag = false;
+		for (i = 0; i < myform.singer.length; i += 1) {
+			if (myform.singer[i].checked) {
+				flag = true;
+			}
+		}
+		if (flag == false) {
+			alert("가수 하나는 체크해야함")
+			return false;
+		}
+		// 성별 체크 
+		flag = false;
+		for (i = 0; i < myform.gender.length; i += 1) {
+			if (myform.gender[i].checked) {
+				flag = true;
+			}
+		}
+		if (flag == false) {
+			alert("성별을 골라주세요")
+			return false;
+		}
+		// 글쓰기 누락 체크
+		if (myform.ta.value == "") {
+			alert("내용을 입력하세요")
+			return false;
+		}
+	}
+</script>
+</head>
+<body>
+	<form action="result.jsp" name="myform">
+		<table border=1>
+			<tr>
+				<td>아이디</td>
+				<td><input type="text" id="id"></td>
+			</tr>
+			<tr>
+				<td>비밀번호</td>
+				<td><input type="password" name="password" size="20"
+					maxlength="10"></td>
+			</tr>
+			<tr>
+				<td>비밀번호 확인</td>
+				<td><input type="password" name="repassword" size="20"
+					maxlength="10"></td>
+			</tr>
+			<tr>
+				<td>이름</td>
+				<td><input type="text" name="name" size="20" maxlength="10"></td>
+			</tr>
+			<tr>
+				<td>전화 번호</td>
+				<td><select name="areacode">
+						<option value="02" selected="selected">02</option>
+						<option value="031">031</option>
+						<option value="051">051</option>
+						<option value="043">043</option>
+						<option value="064">064</option>
+				</select> &nbsp;-&nbsp; <input type="text" name="phone1" size="4"
+					maxlength="4"> &nbsp;-&nbsp; <input type="text"
+					name="phone2" size="4" maxlength="4"></td>
+			</tr>
+
+			<tr>
+				<td>주소</td>
+				<td><input type="text" name="address1" size="30" maxlength="30">
+				</td>
+			</tr>
+			<tr>
+				<td>세부 주소</td>
+				<td><input type="text" name="address2" size="30" maxlength="30"></td>
+			</tr>
+			<tr>
+				<td>email</td>
+				<td><input type="text" name="email" size="30" maxlength="30"></td>
+			</tr>
+
+			<tr>
+				<td>좋아하는 가수</td>
+				<td><input type="checkbox" name="singer" value="소녀시대"
+					checked="checked">소녀시대 <input type="checkbox" name="singer"
+					value="방탄">방탄 <input type="checkbox" name="singer"
+					value="레드벨벳">레드벨벳 <input type="checkbox" name="singer"
+					value="동방신기">동방신기</td>
+			</tr>
+			<tr>
+				<td>성별</td>
+				<td><input type="radio" name="gender" value="남">남 <input
+					type="radio" name="gender" value="여">여</td>
+			</tr>
+			<tr>
+				<td>글 쓰기</td>
+				<td><textarea rows="5" cols="30" name="ta"></textarea></td>
+			</tr>
+			<tr>
+				<td colspan="2" align="center"><input type="submit" value="전송"
+					onClick="return check()"> &nbsp;&nbsp;&nbsp; <input
+					type="reset" value="초기화"></td>
+			</tr>
+		</table>
+	</form>
+</body>
+</html>
+
+<!-- 
+아이디, 비번 누락체크
+비번 == 비번확인
+전화번호는 숫자로 입력
+가수 최소 하나는 선택
+성별 선택
+글쓰기 누락 체크
+누락 문제 없으면 jsp로 이동
+ -->
+
+

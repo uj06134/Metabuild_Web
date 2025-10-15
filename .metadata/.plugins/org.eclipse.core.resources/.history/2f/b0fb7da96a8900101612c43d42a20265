@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript">
+	kor = prompt("국어 점수 입력");
+	eng = prompt("국어 점수 입력");
+	math = prompt("국어 점수 입력");
+	document.write(eval(kor + "+" + eng + "+" + math) + "<br>") 
+	document.write(eval(kor + "+" + eng + "+" + math)/3)
+</script>
+</head>
+<body>
+
+</body>
+</html>
+<!-- 
+국어:77 입력받아
+영어:89
+수학:100
+
+
+합계:266
+평균:88.66666666666667
+
+B학점 if~else 
+B학점 switch~case 
+ -->
+ 

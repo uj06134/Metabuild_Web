@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex07</title>
+</head>
+<body>
+<table border="1" width="400" height="300" align="center">
+	<tr border="1">
+		<td rowspan="3">일</td>
+		<td colspan="3">이</td>
+	</tr>
+	<tr border="1">
+		<td colspan="2">삼</td>
+		<td>팔</td>
+	</tr>
+	<tr border="1">
+		<td>십</td>
+		<td>십일</td>
+		<td>십이</td>
+	</tr>
+	<tr border="1">
+		<td>십삼</td>
+		<td>십사</td>
+		<td>십오</td>
+		<td>십육</td>
+	</tr>
+</body>
+</html>

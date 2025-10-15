@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex03</title>
+</head>
+<body>
+	<ul>
+		<li><a href="https://www.naver.com/">네이버</a>
+		<!-- a태그에 href 속성은 반드시 있어야함 -->
+		<li><a href="https://www.metabuild.co.kr/">메타빌드</a></li>
+		<li><a href="Ex02.html">Ex02.html</a></li>
+	</ul>
+	
+	<img alt="" src="	mages/cafe3.jpg">
+</body>
+</html>
+<!-- charset 기본설정 바꾸기
+window - preferences - web - HTML files - Encoding - UTF-8 -->

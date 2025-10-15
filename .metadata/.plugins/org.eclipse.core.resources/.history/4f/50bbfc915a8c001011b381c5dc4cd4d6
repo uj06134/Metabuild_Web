@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex06_getJSON.html</title>
+<style>
+td {
+	border: 1px solid gray;
+}
+</style>
+<script src="../js/jquery.js" type="text/javascript"></script>
+<script type="text/javascript">
+	$(function(){
+		$.getJSON("item.json",function(data){
+			$('#treeData').append()
+		});
+	});
+	</script>
+</head>
+<body>
+	<h3>과일의 특성 조사 자료</h3>
+	<h6></h6>
+	<table id="treeData"></table>
+</body>
+</html>
+
+
+
+

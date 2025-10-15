@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex07</title>
+<script type="text/javascript">
+	a = Array(4)
+	document.write(a.length + "<br>")
+	a[0] = 'spring'
+	a[1] = 'summer'
+
+	for (i = 0; i < a.length; i++) {
+		document.write(a[i] + " ")
+	}
+
+	b = Array(4, 9, 20)
+	document.write(b.length + "<br>")
+
+	for (i = 0; i < b.length; i++) {
+		document.write(b[i] + " ")
+	}
+
+	document.write("<br>")
+
+	c = [ 'rose', 'tulip', 'lily' ]
+	document.write(c.length + "<br>")
+
+	for (i = 0; i < c.length; i++) {
+		document.write(c[i] + " ")
+	}
+	documnet.write("<br>")
+	for (v in c) {
+		document.write(v + " " + c[v])
+	}
+	document.write("<br>")
+</script>
+</head>
+<body>
+
+</body>
+</html>

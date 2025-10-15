@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script type="text/javascript" src="../js/jquery.js"></script>
+<script type="text/javascript" src="../js/jquery.magnify-1.0.2.js"></script>
+<script type="text/javascript">
+	$(function(){
+		$("#mg").magnify();
+	});
+</script>
+</head>
+<body>
+	<a href = "../images/bigimg0.jpg" id="mg">
+	<img src="../images/smallimg0.jpg" border="2">
+	
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex03</title>
+<script type="text/javascript">
+	function check(){
+		// 정규표현식
+		
+		document.forms
+	}
+</script>
+</head>
+<body>
+	<form>
+		<input type= "text" name="code">
+		<input type= "button" value="클릭" onClick="check()">
+	</form>
+</body>
+</html>

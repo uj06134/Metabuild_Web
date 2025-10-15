@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex02</title>
+
+<style type="text/css">
+	#result{
+		width: 200px;
+		height: 100px;
+		background: yellow;
+	}
+</style>
+<script type="text/javascript">
+	function sumOfTwo(a,b){
+		alert(a+' '+b+' '+'버튼을 클릭했습니다');
+		myarea = document.getElementById("result");
+		if(a == null){
+			myarea.innerHTML = "변수a는 초기화되지 않음<br>변수 b는 " + b + "입니다.";
+		} else if (b == undefined){
+			myarea.innerHTML = "변수b는 초기화되지 않음<br>변수 a는 " + a + "입니다.";
+
+		} else{
+			myarea.innerHTML = "a+b의 값은" + (a+b) + "입니다."
+		}
+		
+	}
+</script>
+</head>
+<body>
+	<form>
+		<input type="button" value="a=3, b=10" onClick="sumOfTwo(3,10)">
+		<input type="button" value="b=7" onClick="sumOfTwo(null,7)">
+		<input type="button" value="a=5" onClick="sumOfTwo(5,null)">
+	</form>
+	<br>
+	<div id="result">
+		
+	</div>
+
+</body>
+</html>

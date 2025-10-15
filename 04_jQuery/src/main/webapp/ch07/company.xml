@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Companys>
+	<Company CompanyType="global">
+		<CompanyName>삼성</CompanyName>
+		<CompanyNumber>001</CompanyNumber>
+		<CompanyAddress>서울시 강남구</CompanyAddress>
+		<Name>배철수</Name>
+	</Company>
+	<Company CompanyType="Corp">
+		<CompanyName>현대</CompanyName>
+		<CompanyNumber>002</CompanyNumber>
+		<CompanyAddress>경기도 성남시</CompanyAddress>
+		<Name>신동엽</Name>
+	</Company>
+</Companys>

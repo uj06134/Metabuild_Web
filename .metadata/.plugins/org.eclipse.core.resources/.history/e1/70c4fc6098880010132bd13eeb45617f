@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>이미지 삽입하기</h1>
+	<img src ="./images/book.jpg" alt = "책"이미지>
+	
+	</img> <!-- ./생략가능(현재 위치 기준) -->
+	
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex07</title>
+<script type="text/javascript">
+	a = Array(4);
+	document.write(a.length + "<br>");
+	a[0]='spring'
+	a[1]="summer"
+	for(i=0;i<a.length;i+=1){
+		document.write(a[i]+" ");
+	}
+	
+	document.write("<br>");
+	
+	b = Array(4,9,20);
+	document.write(b.length + "<br>");
+	for(i=0;b.length;i+=1){
+		document.write(b[i]+" ");
+	}
+</script>
+</head>
+<body>
+
+</body>
+</html>

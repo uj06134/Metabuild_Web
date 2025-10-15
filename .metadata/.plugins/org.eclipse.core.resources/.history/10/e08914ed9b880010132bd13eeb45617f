@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex03</title>
+</head>
+<body>
+	<ul>
+		<li><a href="">네이버</a>
+		
+	</ul>
+</body>
+</html>
+<!-- charset 기본설정 바꾸기
+window - preferences - web - HTML files - Encoding - UTF-8 -->

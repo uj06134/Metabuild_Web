@@ -1,0 +1,66 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>이미지 요소를 세로로 배치하기</title>
+		<meta charset="UTF-8" />
+		<style type="text/css">
+				body { 
+						margin-top:30px;
+						}
+				h1 {
+						font:20px "맑은 고딕",돋움,arial; 
+						color:#fff;
+						background-color:#690;
+						border-radius:20px;
+						padding:5px 30px;
+						margin-bottom:20px;
+				}
+				#newBookBox {
+					margin:30px auto;
+					width:400px;
+					background-color:#cc9;
+					border-radius:10px;
+					padding:20px;
+				}
+				/* img Layout */
+	
+		</style>
+	</head>
+
+	<body>
+		<div id="newBookBox">
+			<h1>New Book</h1>
+			<div>
+				<img src="images/new_book1.gif" width="80" height="100" alt="파워포인트" />
+				<img src="images/new_book2.jpg" width="80" height="100" alt="아이폰 프로그래밍" />
+				<img src="images/new_book3.gif" width="80" height="100" alt="프레젠테이션" />
+				<img src="images/new_book4.gif" width="80" height="100" alt="포토샵" />
+			</div>
+		</div>
+	</body>
+</html>
+<!-- 
+블록(block) 요소 정리
+-----------------------------------
+1. 한 줄 전체(가로 공간)를 차지한다 (자동 줄바꿈 발생).
+2. 기본적으로 width: 100% 성격을 가진다.
+3. margin, padding, width, height 모두 적용 가능하다.
+4. 대표 태그: div, p, h1~h6, ul, ol, li, table, form 등
+5. 인라인 요소와 달리, 옆에 다른 요소가 올 수 없다.
+-----------------------------------
+-->
+
+<!-- 
+인라인(inline) 요소 정리
+-----------------------------------
+1. 내용(content) 크기만큼만 공간을 차지한다.
+2. 줄바꿈이 자동으로 일어나지 않는다 (옆에 다른 요소가 올 수 있음).
+3. width, height는 적용되지 않음 → margin/padding도 좌우만 적용됨.
+4. 대표 태그: span, a, b, i, em, strong, img 등
+5. 블록 요소 안에 포함되어 사용되는 경우가 많다.
+-----------------------------------
+-->
+
+
+
+

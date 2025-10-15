@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex01</title>
+<script type="text/javascript">
+	function closeWindow(){
+		alert(1);
+	}
+</script>
+
+</head>
+<!-- 팝업창 -->
+<!-- window.open('연결할 url', '창이름', '창의 속성'); -->
+<!-- onLoad: 이벤트 처리 -->
+<body onLoad="window.open('Ex01_popup.html','pop','width=300 height=400')">
+	<input type="button" value="창닫기" onclick=closeWindow()>
+</body>
+</html>

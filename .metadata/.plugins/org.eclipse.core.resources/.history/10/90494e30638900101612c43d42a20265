@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex02</title>
+<script type="text/javascript">
+	function sumOfTwo(){
+		alert('버튼을 클릭했습니다');
+	}
+</script>
+</head>
+<body>
+	<form>
+		<input type="button" value="a=3, b=10" onClick="sumOfTwo()">
+		<input type="button" value="b=7" onClick="sumOfTwo()">
+		<input type="button" value="a=5" onClick="sumOfTwo()">
+	</form>
+</body>
+</html>

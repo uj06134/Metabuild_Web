@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Ex02_bind.html</title>
+<script type="text/javascript" src="../js/jquery.js"></script>
+<script type="text/javascript">
+	$(function(){
+		cnt = 0;
+		$('img').bind({
+				'mouseover': function(){
+					$('img').attr('src','../images/but2.gif')
+					cnt ++;
+					if(cnt==5)
+						$('img').unbind();
+				},
+				'mouseout': function(){
+					$('img').attr('src','../images/but1.gif')
+					cnt ++;
+					if(cnt==5)
+						$('img').unbind();
+				}
+		});
+		
+	});
+</script>	
+</head>
+<body>
+	<img src="../images/but1.gif">
+</body>
+</html>
+
+

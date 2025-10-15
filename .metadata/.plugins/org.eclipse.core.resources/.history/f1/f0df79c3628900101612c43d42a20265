@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex02</title>
+<script type="text/javascript">
+	function sumOfTwo(){
+		
+	}
+</script>
+</head>
+<body>
+	<form>
+		<input type="button" value="a=3, b=10" onClick="">
+		<input type="button" value="b=7">
+		<input type="button" value="a=5">
+	</form>
+</body>
+</html>

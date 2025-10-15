@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style type="text/css">
+	.spotlight{
+		background-color: yellow;
+	}
+	.redText{
+		color: red;
+	}
+	.largeText{
+		font-size: 30pt;
+	}
+</style>
+<title>Ex01_element.html</title>
+<script type="text/javascript" src="../js/jquery.js"></script>
+<script type="text/javascript">
+	$(document).ready(function(){
+		// alert(1);
+		$('span').addClass('spotlight'); // $: 객체로 만들기
+		$('div').addClass();
+	});
+</script>
+</head>
+<body>
+	<span id="simpletext1" >simple</span> 
+	<div class="simpletext1">jQuery</div>
+	<span id="simpletext2">basic</span>
+	<div id="simpletext3">example</div>
+
+	<hr>
+	
+	<div>
+		<em>Hello!</em> 
+		<em>jQuery</em> 
+		<em>forever</em>
+	</div>
+	<span> 
+		<em>Good Bye!</em> 
+		<em>javascript</em>
+	</span>
+
+</body>
+</html>
+

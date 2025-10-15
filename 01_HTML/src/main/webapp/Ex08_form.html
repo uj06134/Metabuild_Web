@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex08</title>
+</head>
+<body>
+	<h1>예약 문의</h1>
+	<form action="result.jsp">
+		<p>
+			<label>작성자</label> <input name="userName" type="text" value="홍길동">
+		</p>
+
+		<p>
+			<label>비밀번호</label> <input name="userPw" type="password">
+		</p>
+
+		<p>
+			<label>제목</label> <input name="userTitle" type="text">
+		</p>
+
+		<p>
+			<label>이메일</label> <input name="userEmail" type="email">
+		</p>
+
+		<p>
+			<label>투숙 날짜</label> <input name="userDate" type="date">
+		</p>
+
+		<p>
+			<label>투숙 인원</label> <input name="userNumber" type="number">
+		</p>
+
+		<p>
+		<fieldset style="width: 30%">
+			<legend>객실 선택</legend>
+			<input name="userRoom" type="radio" value="single" checked="checked">single <input
+				name="userRoom" type="radio" value="double">double <input
+				name="userRoom" type="radio" value="twin">twin
+			<!-- name에 value가 담긴다 -->
+		</fieldset>
+		</p>
+		<p>
+			예약자 성별 선택<br>
+			<input type="radio" name="gender" value="man">남자			
+			<input type="radio" name="gender" value="woman">여자			
+		</p>
+		
+		<p>
+			<label>Email</label>
+			<input name="user#mail1" type="text"> @
+			<select name="userEmail2">
+				<option>선택</option>
+				<option value="naver.com">naver.com</option>
+				<option value="daum.net">daum.net</option>
+				<option value="gmail.com">gmail.com</option>
+			</select>
+		</p>
+		
+		<p>
+			<label>평점</label>
+			<input name="userScore" type="range" min="1" max="10" value="5">
+		</p>
+
+		<p>
+			<fieldset style="width: 30%">
+			<legend>옵션 선택</legend>
+			<input type="checkbox" name="userOption" valus="조식" checked>조식 <!-- checked로 생략 가능 -->
+			<input type="checkbox" name="userOption" valus="바베큐">바베큐
+			<input type="checkbox" name="userOption" valus="픽업 서비스">픽업 서비스
+			</fieldset>
+		</p>
+		
+		<P>
+			신원 확인용 사진 올려주세요.
+			<input type="file" name="userFile"> 
+		</P>
+		<p>
+			<label>문의사항</label> <br>
+			<textarea name="userMsg" rows="3" cols="50">문의사항을 입력하세요.</textarea>
+		</p>
+		
+
+		<p>
+			<input type="submit" value="전송"> 
+			<input type="reset" value="취소">
+			<input type="button" value="버튼">
+		</p>
+
+	</form>
+</body>
+</html>

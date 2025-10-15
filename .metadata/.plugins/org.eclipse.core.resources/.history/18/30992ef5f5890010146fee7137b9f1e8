@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex08</title>
+<script type="text/javascript">
+	now = new Date();
+	document.write("now1:" + now + "<br>")
+	document.write("now2:" + now.toString() + "<br>")
+	document.write("now3:" + now.toDateString() + "<br>")
+	document.write("now3:" + now.toTimeString() + "<br>")
+</script>
+</head>
+<body>
+
+</body>
+</html>

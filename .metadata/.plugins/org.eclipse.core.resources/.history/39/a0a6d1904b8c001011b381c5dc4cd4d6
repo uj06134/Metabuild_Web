@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex06</title>
+<style type="text/css">
+	table {
+		width:80%;
+		height: 600x;
+		margin: auto;
+		text-align: center;
+		border-collapse: collapse;
+	}
+	th, td {
+        border: 1px solid black;
+    }
+    th {
+    	background-color: pink; 
+    }
+    
+</style>
+<script type="text/javascript">
+	document.write("<table>");
+	document.write("<tr>");
+	for (i=2;i<=9;i+=1) {
+		document.write("<th>" + i + "단</th>");
+	}
+	document.write("</tr>");
+
+	for (i=1;i<=9;i+=1) {
+		document.write("<tr>");
+		for (j=2;j<=9;j+=1) {
+			document.write("<td>" + j + " × " + i + " = " + (j * i) + "</td>");
+		}
+		document.write("</tr>");
+	}
+	document.write("</table>");
+</script>
+</head>
+<body>
+</body>
+</html>

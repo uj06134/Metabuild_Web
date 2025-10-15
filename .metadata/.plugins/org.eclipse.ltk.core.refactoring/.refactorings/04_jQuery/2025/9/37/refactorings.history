@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;04_jQuery/src/main/webapp/ch07/NewFile.xml&apos; to &apos;familt.xml&apos;" description="Rename resource &apos;NewFile.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/ch07/NewFile.xml" name="familt.xml" stamp="1757299908401" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;04_jQuery/src/main/webapp/ch07/familt.xml&apos; to &apos;family.xml&apos;" description="Rename resource &apos;familt.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/ch07/familt.xml" name="family.xml" stamp="1757299916598" updateReferences="true"/>
+</session>

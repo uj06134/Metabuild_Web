@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>unit02_00_posittion.html</title>
+<style type = "text/css">
+/* 
+position 정리
+----------------------------------------
+static   : 기본값, 문서 흐름대로 배치됨 (좌표 무시)
+relative : 문서 흐름 유지 + 자기 자리 기준으로 이동 (top, left 등 적용 가능)
+absolute : 문서 흐름에서 제거 + 부모(가까운 position 속성 있는 요소) 기준으로 배치
+fixed    : 문서 흐름에서 제거 + 화면(Viewport) 기준으로 고정 (스크롤해도 움직이지 않음)
+----------------------------------------
+*/
+
+    .box1, .box2, .box3{
+        width : 200px;
+        height : 200px;
+    }
+    
+    .box1{
+        border : 3px solid red;
+        position : fixed; 
+        left : 20px;
+        top : 30px;
+    }
+    .box2{
+        border : 3px solid blue;
+        position : fixed;
+        left : 100px;
+        top : 100px;
+    }
+    .box3{
+        border : 3px solid green;
+        position : fixed	;
+        left : 200px;
+        top : 200px;
+    }
+</style>
+</head>
+<body>
+	<div class="box1"></div>
+	<div class="box2"></div>
+	<div class="box3"></div>
+</body>
+</html>

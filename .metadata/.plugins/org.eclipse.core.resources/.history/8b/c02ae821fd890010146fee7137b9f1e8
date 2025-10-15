@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ex01</title>
+</head>
+<!-- onLoad: 이벤트 처리 -->
+<body onLoad="window.open('Ex01_popup.html','pop','width=300 height=400')">
+
+</body>
+</html>

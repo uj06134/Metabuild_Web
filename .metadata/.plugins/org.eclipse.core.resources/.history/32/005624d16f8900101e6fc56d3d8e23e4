@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>정리</title>
+</head>
+<body>
+	<h3>ul태그</h3>
+	<ul>
+		<li>순서x</li>
+		<li>순서x</li>
+		<li>순서x</li>
+	</ul>
+	
+	<h3>ol태그</h3>
+	<ol>
+		<li>순서1</li>
+		<li>순서2</li>
+		<li>순서3</li>
+	</ol>
+	
+	<h3>이미지 삽입</h3>
+	
+</body>
+</html>
